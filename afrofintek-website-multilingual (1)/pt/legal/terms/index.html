@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Termos de Utilização da AfroFinTek — condições legais para utilização dos nossos serviços, sites e aplicações." />
+<title>Termos de Utilização · AfroFinTek</title>
+
+<link rel="alternate" hreflang="pt" href="https://afrofintek.com/pt/legal/terms/" />
+<link rel="alternate" hreflang="en" href="https://afrofintek.com/en/legal/terms/" />
+<link rel="alternate" hreflang="fr" href="https://afrofintek.com/fr/legal/terms/" />
+<link rel="alternate" hreflang="es" href="https://afrofintek.com/es/legal/terms/" />
+<link rel="alternate" hreflang="ar" href="https://afrofintek.com/ar/legal/terms/" />
+<link rel="alternate" hreflang="x-default" href="https://afrofintek.com/pt/legal/terms/" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --afro-navy: #06111F;
+    --afro-navy-2: #0A1A2E;
+    --afro-navy-3: #0E2240;
+    --afro-gold: #D9A441;
+    --afro-gold-light: #F4C766;
+    --afro-white: #F5F1E8;
+    --afro-cream: #EAE3D2;
+    --afro-text: #C8D0DC;
+    --afro-muted: #8995A3;
+    --afro-line: #1c2a3e;
+    --afro-line-strong: #2a3a52;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Manrope', system-ui, sans-serif;
+    --radius-md: 12px;
+  }
+  *,*::before,*::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--afro-navy);
+    color: var(--afro-text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a { color: var(--afro-gold-light); text-decoration: none; transition: color 0.2s ease; }
+  a:hover { color: var(--afro-gold); }
+  .container { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  /* ===== Header simplificado ===== */
+  .legal-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(6,17,31,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--afro-line);
+  }
+  .legal-header .nav-wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 24px;
+    max-width: 880px; margin: 0 auto;
+  }
+  .legal-header .brand img { height: 28px; width: auto; display: block; }
+  .legal-header .back-link {
+    font-size: 0.85rem; color: var(--afro-muted);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .legal-header .back-link:hover { color: var(--afro-gold-light); }
+
+  /* ===== Hero ===== */
+  .legal-hero { padding: 80px 0 50px; border-bottom: 1px solid var(--afro-line); }
+  .legal-eyebrow {
+    display: inline-block;
+    font-size: 0.72rem; letter-spacing: 0.22em;
+    color: var(--afro-gold); text-transform: uppercase;
+    font-weight: 600; margin-bottom: 24px;
+  }
+  .legal-hero h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(2rem, 4.5vw, 3.4rem);
+    line-height: 1.12;
+    margin: 0 0 20px;
+    color: var(--afro-white);
+    letter-spacing: -0.01em;
+  }
+  .legal-hero h1 em { font-style: italic; font-weight: 300; color: var(--afro-gold-light); }
+  .legal-hero .updated {
+    font-size: 0.85rem; color: var(--afro-muted);
+    margin-top: 10px;
+  }
+  .legal-hero .intro {
+    font-size: 1.08rem; line-height: 1.65;
+    color: var(--afro-text); max-width: 60ch;
+    margin-top: 24px;
+  }
+
+  /* ===== Table of contents ===== */
+  .legal-toc {
+    background: var(--afro-navy-2);
+    border: 1px solid var(--afro-line);
+    border-radius: var(--radius-md);
+    padding: 28px 32px;
+    margin: 40px 0 60px;
+  }
+  .legal-toc h3 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--afro-gold-light);
+    font-size: 0.95rem;
+    margin: 0 0 18px;
+    letter-spacing: 0.04em;
+  }
+  .legal-toc ol {
+    margin: 0; padding-left: 22px;
+    counter-reset: toc-counter;
+    list-style: none;
+  }
+  .legal-toc ol li {
+    counter-increment: toc-counter;
+    padding: 7px 0;
+    font-size: 0.92rem;
+  }
+  .legal-toc ol li::before {
+    content: counter(toc-counter, lower-roman) ".";
+    color: var(--afro-gold);
+    font-family: var(--font-display);
+    font-style: italic;
+    margin-right: 12px;
+    display: inline-block;
+    min-width: 32px;
+  }
+  .legal-toc ol li a { color: var(--afro-text); }
+  .legal-toc ol li a:hover { color: var(--afro-gold-light); }
+
+  /* ===== Sections ===== */
+  .legal-body { padding: 0 0 80px; }
+  .legal-section { margin-bottom: 64px; scroll-margin-top: 100px; }
+  .legal-section h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.65rem;
+    line-height: 1.25;
+    color: var(--afro-white);
+    margin: 0 0 8px;
+    position: relative;
+    padding-top: 4px;
+  }
+  .legal-section .section-num {
+    display: block;
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--afro-gold);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+  .legal-section h3 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--afro-gold-light);
+    font-size: 1.05rem;
+    margin: 32px 0 12px;
+  }
+  .legal-section p { margin: 14px 0; color: var(--afro-text); }
+  .legal-section p strong { color: var(--afro-white); font-weight: 600; }
+  .legal-section ul {
+    margin: 14px 0;
+    padding-left: 0;
+    list-style: none;
+  }
+  .legal-section ul li {
+    padding: 6px 0 6px 22px;
+    position: relative;
+    color: var(--afro-text);
+  }
+  .legal-section ul li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--afro-gold);
+    font-family: var(--font-display);
+  }
+  .legal-section .info-box {
+    margin: 24px 0;
+    padding: 20px 24px;
+    background: var(--afro-navy-2);
+    border-left: 3px solid var(--afro-gold);
+    border-radius: 4px;
+  }
+  .legal-section .info-box p { margin: 6px 0; }
+  .legal-section .info-box .label {
+    font-size: 0.72rem; letter-spacing: 0.2em;
+    color: var(--afro-gold); text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  /* ===== Footer ===== */
+  .legal-footer {
+    border-top: 1px solid var(--afro-line);
+    padding: 40px 0 60px;
+    color: var(--afro-muted);
+    font-size: 0.84rem;
+  }
+  .legal-footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .legal-footer .other-docs { display: flex; gap: 24px; }
+  .legal-footer .other-docs a { color: var(--afro-text); }
+
+  /* ===== Lang switcher ===== */
+  .lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+  }
+  .lang-switcher .lang-link {
+    color: var(--afro-muted);
+    padding: 5px 6px;
+    border-radius: 4px;
+  }
+  .lang-switcher .lang-link:hover { color: var(--afro-gold-light); }
+  .lang-switcher .lang-link.active {
+    color: var(--afro-gold);
+    pointer-events: none;
+  }
+  .lang-switcher .lang-sep { color: var(--afro-line-strong); }
+
+  /* ===== Mobile ===== */
+  @media (max-width: 640px) {
+    .legal-hero { padding: 50px 0 36px; }
+    .legal-toc { padding: 22px 24px; }
+    .legal-section { margin-bottom: 48px; }
+    .legal-section h2 { font-size: 1.4rem; }
+    .legal-footer .container { flex-direction: column; }
+  }
+
+  /* ===== RTL para árabe ===== */
+  html[dir="rtl"] body { font-family: 'Tajawal', 'Manrope', sans-serif; }
+  html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 {
+    font-family: 'Tajawal', 'Fraunces', Georgia, serif;
+  }
+  html[dir="rtl"] .legal-section ul li { padding-left: 0; padding-right: 22px; }
+  html[dir="rtl"] .legal-section ul li::before { left: auto; right: 0; }
+  html[dir="rtl"] .legal-section .info-box { border-left: none; border-right: 3px solid var(--afro-gold); }
+</style>
+</head>
+<body>
+
+<header class="legal-header">
+  <div class="nav-wrap">
+    <a href="../../" class="brand">
+      <img src="../../../img/logo-afrofintek-gold.png" alt="AfroFinTek" />
+    </a>
+    <a href="../../" class="back-link">← Voltar à home</a>
+    <div class="lang-switcher" role="navigation" aria-label="Language"><a href="#" class="lang-link active" lang="pt">PT</a><span class="lang-sep">|</span><a href="../../../en/legal/terms/" class="lang-link" lang="en">EN</a><span class="lang-sep">|</span><a href="../../../fr/legal/terms/" class="lang-link" lang="fr">FR</a><span class="lang-sep">|</span><a href="../../../es/legal/terms/" class="lang-link" lang="es">ES</a><span class="lang-sep">|</span><a href="../../../ar/legal/terms/" class="lang-link" lang="ar">AR</a></div>
+  </div>
+</header>
+
+<main>
+  <section class="legal-hero">
+    <div class="container">
+      <span class="legal-eyebrow">Documentos Legais · Termos</span>
+      <h1>Termos de <em>Utilização.</em></h1>
+      <p class="updated">Última atualização: 3 de Junho de 2026</p>
+      <p class="intro">Estes termos regulam a utilização dos serviços, sites e aplicações da AfroFinTek. Ao aceder ou utilizar qualquer dos nossos produtos, aceita os termos descritos neste documento.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="legal-toc" aria-label="Índice">
+      <h3>Índice</h3>
+      <ol>
+                <li><a href="#acceptance">Aceitação dos termos</a></li>
+        <li><a href="#services">Descrição dos serviços</a></li>
+        <li><a href="#account">Conta de utilizador</a></li>
+        <li><a href="#obligations">Obrigações do utilizador</a></li>
+        <li><a href="#ip">Propriedade intelectual</a></li>
+        <li><a href="#liability">Limitação de responsabilidade</a></li>
+        <li><a href="#termination">Cessação</a></li>
+        <li><a href="#law">Lei aplicável e jurisdição</a></li>
+        <li><a href="#general">Disposições gerais</a></li>
+      </ol>
+    </nav>
+
+    <div class="legal-body">
+            <section class="legal-section" id="acceptance">
+        <span class="section-num">i.</span>
+        <h2>Aceitação dos termos</h2>
+        <p>Ao aceder ao site afrofintek.com, criar uma conta ou utilizar qualquer aplicação ou serviço fornecido pela AfroFinTek (em conjunto, os "Serviços"), declara que leu, compreendeu e aceita ficar vinculado a estes Termos de Utilização e à nossa <a href="../privacy/">Política de Privacidade</a>.</p>
+                <p>Se não concordar com qualquer cláusula, não deve utilizar os Serviços. A utilização continuada constitui aceitação inequívoca.</p>
+                <p>Se aceita estes termos em nome de uma organização, declara ter autoridade para vincular essa organização aos presentes termos.</p>
+      </section>
+      <section class="legal-section" id="services">
+        <span class="section-num">ii.</span>
+        <h2>Descrição dos serviços</h2>
+        <p>A AfroFinTek desenvolve e opera um ecossistema de soluções digitais para mercados africanos:</p>
+                <ul>
+                  <li><strong>Yamioo:</strong> motor de pesquisa local de pessoas, locais e serviços</li>
+                  <li><strong>Yamilook:</strong> rede social e comunidade digital africana</li>
+                  <li><strong>Sumba:</strong> marketplace da economia real</li>
+                  <li><strong>Kilapi:</strong> serviços de inclusão financeira (sujeitos a regulação BNA Angola)</li>
+                  <li><strong>AfroLoc:</strong> sistema de endereçamento digital</li>
+                </ul>
+                <p>Reservamos o direito de modificar, suspender ou descontinuar qualquer Serviço, no todo ou em parte, com aviso prévio razoável quando aplicável.</p>
+      </section>
+      <section class="legal-section" id="account">
+        <span class="section-num">iii.</span>
+        <h2>Conta de utilizador</h2>
+        <p>Para utilizar determinados Serviços, é necessário criar uma conta. Ao criar uma conta:</p>
+                <ul>
+                  <li>Compromete-se a fornecer informação verdadeira, atual e completa</li>
+                  <li>É responsável pela confidencialidade da sua palavra-passe</li>
+                  <li>É responsável por todas as atividades realizadas na sua conta</li>
+                  <li>Compromete-se a notificar-nos imediatamente de qualquer uso não autorizado</li>
+                  <li>Deve ter pelo menos 18 anos (ou ter consentimento parental conforme legislação aplicável)</li>
+                </ul>
+                <p>Podemos suspender ou encerrar contas que violem estes termos, com ou sem aviso prévio.</p>
+      </section>
+      <section class="legal-section" id="obligations">
+        <span class="section-num">iv.</span>
+        <h2>Obrigações do utilizador</h2>
+        <p>Ao utilizar os Serviços, compromete-se a NÃO:</p>
+                <ul>
+                  <li>Utilizar os Serviços para fins ilegais, fraudulentos ou prejudiciais</li>
+                  <li>Carregar conteúdos difamatórios, ofensivos, discriminatórios ou que violem direitos de terceiros</li>
+                  <li>Tentar aceder a partes não autorizadas dos Serviços ou de outros utilizadores</li>
+                  <li>Interferir com o funcionamento dos Serviços ou tentar contornar medidas de segurança</li>
+                  <li>Utilizar bots, scrapers ou ferramentas automatizadas sem autorização expressa</li>
+                  <li>Vender, transferir ou sublicenciar a sua conta a terceiros</li>
+                  <li>Utilizar os Serviços para enviar spam ou marketing não solicitado</li>
+                  <li>Praticar engenharia inversa, descompilar ou tentar extrair o código-fonte</li>
+                </ul>
+      </section>
+      <section class="legal-section" id="ip">
+        <span class="section-num">v.</span>
+        <h2>Propriedade intelectual</h2>
+        <p>Todos os direitos de propriedade intelectual sobre os Serviços, incluindo software, design, logotipos, marcas, textos e conteúdos (exceto conteúdo do utilizador), pertencem à AfroFinTek GmbH ou aos seus licenciadores.</p>
+                <p>Concedemos-lhe uma licença limitada, não exclusiva, não transferível e revogável para utilizar os Serviços de acordo com estes termos.</p>
+                <h3>Conteúdo do utilizador</h3>
+                <p>Ao publicar conteúdo nos Serviços (textos, imagens, vídeos, etc.), mantém os direitos sobre esse conteúdo mas concede à AfroFinTek uma licença mundial, gratuita, não exclusiva e sublicenciável para o usar, reproduzir, modificar e exibir no contexto da prestação e melhoria dos Serviços.</p>
+                <p>Garante ter os direitos necessários para conceder esta licença e que o conteúdo não viola direitos de terceiros.</p>
+      </section>
+      <section class="legal-section" id="liability">
+        <span class="section-num">vi.</span>
+        <h2>Limitação de responsabilidade</h2>
+        <p>Os Serviços são fornecidos "tal como estão" e "conforme disponíveis", sem garantias de qualquer tipo, expressas ou implícitas, na medida do permitido por lei.</p>
+                <p>Na máxima extensão permitida pela lei aplicável:</p>
+                <ul>
+                  <li>Não somos responsáveis por danos indiretos, incidentais, consequenciais ou punitivos</li>
+                  <li>A nossa responsabilidade total agregada não excederá o maior dos valores pagos por si nos últimos 12 meses ou 100 EUR</li>
+                  <li>Não somos responsáveis por perdas de dados, lucros cessantes ou interrupções de negócio</li>
+                </ul>
+                <p>Estas limitações não se aplicam em casos de dolo, negligência grave ou violação de direitos fundamentais.</p>
+      </section>
+      <section class="legal-section" id="termination">
+        <span class="section-num">vii.</span>
+        <h2>Cessação</h2>
+        <p>Pode encerrar a sua conta a qualquer momento através das configurações da sua conta ou contactando-nos.</p>
+                <p>Podemos suspender ou encerrar o seu acesso aos Serviços, com ou sem aviso, em caso de:</p>
+                <ul>
+                  <li>Violação destes termos</li>
+                  <li>Atividade fraudulenta ou ilegal</li>
+                  <li>Obrigação legal ou ordem judicial</li>
+                  <li>Descontinuação do Serviço</li>
+                </ul>
+                <p>Após o encerramento, os dados serão tratados conforme a nossa <a href="../privacy/">Política de Privacidade</a>.</p>
+      </section>
+      <section class="legal-section" id="law">
+        <span class="section-num">viii.</span>
+        <h2>Lei aplicável e jurisdição</h2>
+        <p>Estes Termos são regidos pela legislação alemã para utilizadores na União Europeia, e pela legislação angolana para utilizadores em Angola e outros países africanos.</p>
+                <p>Para resolução de litígios:</p>
+                <ul>
+                  <li><strong>Utilizadores na UE:</strong> tribunais competentes em Hamburgo, Alemanha</li>
+                  <li><strong>Utilizadores em Angola:</strong> tribunais competentes em Luanda, Angola</li>
+                </ul>
+                <p>Consumidores na UE têm também acesso à plataforma de resolução de litígios em linha da Comissão Europeia: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a></p>
+      </section>
+      <section class="legal-section" id="general">
+        <span class="section-num">ix.</span>
+        <h2>Disposições gerais</h2>
+        <p><strong>Alterações:</strong> Podemos modificar estes Termos. As alterações materiais serão notificadas com pelo menos 30 dias de antecedência.</p>
+                <p><strong>Cessão:</strong> Pode ceder a sua posição contratual com o nosso consentimento por escrito. Podemos ceder os nossos direitos e obrigações em casos de fusão, aquisição ou reorganização.</p>
+                <p><strong>Independência das cláusulas:</strong> Se alguma cláusula for considerada inválida, as restantes mantêm-se em vigor.</p>
+                <p><strong>Renúncia:</strong> A nossa eventual não-exigência de qualquer direito não constitui renúncia ao mesmo.</p>
+                <p><strong>Contactos:</strong> Para questões sobre estes Termos, contacte <a href="mailto:legal@afrofintek.com">legal@afrofintek.com</a></p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="legal-footer">
+  <div class="container">
+    <div>
+      © 2026 AfroFinTek GmbH · AfroFinTek Lda
+    </div>
+    <div class="other-docs">
+      <a href="../privacy/">Privacidade</a>
+      <a href="../cookies/">Cookies</a>
+      <a href="../../">Home</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

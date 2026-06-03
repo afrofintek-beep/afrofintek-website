@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="AfroFinTek Cookie Policy — which cookies we use, what they are for and how you can manage your preferences." />
+<title>Cookie Policy · AfroFinTek</title>
+
+<link rel="alternate" hreflang="pt" href="https://afrofintek.com/pt/legal/cookies/" />
+<link rel="alternate" hreflang="en" href="https://afrofintek.com/en/legal/cookies/" />
+<link rel="alternate" hreflang="fr" href="https://afrofintek.com/fr/legal/cookies/" />
+<link rel="alternate" hreflang="es" href="https://afrofintek.com/es/legal/cookies/" />
+<link rel="alternate" hreflang="ar" href="https://afrofintek.com/ar/legal/cookies/" />
+<link rel="alternate" hreflang="x-default" href="https://afrofintek.com/pt/legal/cookies/" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --afro-navy: #06111F;
+    --afro-navy-2: #0A1A2E;
+    --afro-navy-3: #0E2240;
+    --afro-gold: #D9A441;
+    --afro-gold-light: #F4C766;
+    --afro-white: #F5F1E8;
+    --afro-cream: #EAE3D2;
+    --afro-text: #C8D0DC;
+    --afro-muted: #8995A3;
+    --afro-line: #1c2a3e;
+    --afro-line-strong: #2a3a52;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Manrope', system-ui, sans-serif;
+    --radius-md: 12px;
+  }
+  *,*::before,*::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--afro-navy);
+    color: var(--afro-text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a { color: var(--afro-gold-light); text-decoration: none; transition: color 0.2s ease; }
+  a:hover { color: var(--afro-gold); }
+  .container { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  /* ===== Header simplificado ===== */
+  .legal-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(6,17,31,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--afro-line);
+  }
+  .legal-header .nav-wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 24px;
+    max-width: 880px; margin: 0 auto;
+  }
+  .legal-header .brand img { height: 28px; width: auto; display: block; }
+  .legal-header .back-link {
+    font-size: 0.85rem; color: var(--afro-muted);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .legal-header .back-link:hover { color: var(--afro-gold-light); }
+
+  /* ===== Hero ===== */
+  .legal-hero { padding: 80px 0 50px; border-bottom: 1px solid var(--afro-line); }
+  .legal-eyebrow {
+    display: inline-block;
+    font-size: 0.72rem; letter-spacing: 0.22em;
+    color: var(--afro-gold); text-transform: uppercase;
+    font-weight: 600; margin-bottom: 24px;
+  }
+  .legal-hero h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(2rem, 4.5vw, 3.4rem);
+    line-height: 1.12;
+    margin: 0 0 20px;
+    color: var(--afro-white);
+    letter-spacing: -0.01em;
+  }
+  .legal-hero h1 em { font-style: italic; font-weight: 300; color: var(--afro-gold-light); }
+  .legal-hero .updated {
+    font-size: 0.85rem; color: var(--afro-muted);
+    margin-top: 10px;
+  }
+  .legal-hero .intro {
+    font-size: 1.08rem; line-height: 1.65;
+    color: var(--afro-text); max-width: 60ch;
+    margin-top: 24px;
+  }
+
+  /* ===== Table of contents ===== */
+  .legal-toc {
+    background: var(--afro-navy-2);
+    border: 1px solid var(--afro-line);
+    border-radius: var(--radius-md);
+    padding: 28px 32px;
+    margin: 40px 0 60px;
+  }
+  .legal-toc h3 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--afro-gold-light);
+    font-size: 0.95rem;
+    margin: 0 0 18px;
+    letter-spacing: 0.04em;
+  }
+  .legal-toc ol {
+    margin: 0; padding-left: 22px;
+    counter-reset: toc-counter;
+    list-style: none;
+  }
+  .legal-toc ol li {
+    counter-increment: toc-counter;
+    padding: 7px 0;
+    font-size: 0.92rem;
+  }
+  .legal-toc ol li::before {
+    content: counter(toc-counter, lower-roman) ".";
+    color: var(--afro-gold);
+    font-family: var(--font-display);
+    font-style: italic;
+    margin-right: 12px;
+    display: inline-block;
+    min-width: 32px;
+  }
+  .legal-toc ol li a { color: var(--afro-text); }
+  .legal-toc ol li a:hover { color: var(--afro-gold-light); }
+
+  /* ===== Sections ===== */
+  .legal-body { padding: 0 0 80px; }
+  .legal-section { margin-bottom: 64px; scroll-margin-top: 100px; }
+  .legal-section h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.65rem;
+    line-height: 1.25;
+    color: var(--afro-white);
+    margin: 0 0 8px;
+    position: relative;
+    padding-top: 4px;
+  }
+  .legal-section .section-num {
+    display: block;
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--afro-gold);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+  .legal-section h3 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--afro-gold-light);
+    font-size: 1.05rem;
+    margin: 32px 0 12px;
+  }
+  .legal-section p { margin: 14px 0; color: var(--afro-text); }
+  .legal-section p strong { color: var(--afro-white); font-weight: 600; }
+  .legal-section ul {
+    margin: 14px 0;
+    padding-left: 0;
+    list-style: none;
+  }
+  .legal-section ul li {
+    padding: 6px 0 6px 22px;
+    position: relative;
+    color: var(--afro-text);
+  }
+  .legal-section ul li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--afro-gold);
+    font-family: var(--font-display);
+  }
+  .legal-section .info-box {
+    margin: 24px 0;
+    padding: 20px 24px;
+    background: var(--afro-navy-2);
+    border-left: 3px solid var(--afro-gold);
+    border-radius: 4px;
+  }
+  .legal-section .info-box p { margin: 6px 0; }
+  .legal-section .info-box .label {
+    font-size: 0.72rem; letter-spacing: 0.2em;
+    color: var(--afro-gold); text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  /* ===== Footer ===== */
+  .legal-footer {
+    border-top: 1px solid var(--afro-line);
+    padding: 40px 0 60px;
+    color: var(--afro-muted);
+    font-size: 0.84rem;
+  }
+  .legal-footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .legal-footer .other-docs { display: flex; gap: 24px; }
+  .legal-footer .other-docs a { color: var(--afro-text); }
+
+  /* ===== Lang switcher ===== */
+  .lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+  }
+  .lang-switcher .lang-link {
+    color: var(--afro-muted);
+    padding: 5px 6px;
+    border-radius: 4px;
+  }
+  .lang-switcher .lang-link:hover { color: var(--afro-gold-light); }
+  .lang-switcher .lang-link.active {
+    color: var(--afro-gold);
+    pointer-events: none;
+  }
+  .lang-switcher .lang-sep { color: var(--afro-line-strong); }
+
+  /* ===== Mobile ===== */
+  @media (max-width: 640px) {
+    .legal-hero { padding: 50px 0 36px; }
+    .legal-toc { padding: 22px 24px; }
+    .legal-section { margin-bottom: 48px; }
+    .legal-section h2 { font-size: 1.4rem; }
+    .legal-footer .container { flex-direction: column; }
+  }
+
+  /* ===== RTL para árabe ===== */
+  html[dir="rtl"] body { font-family: 'Tajawal', 'Manrope', sans-serif; }
+  html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 {
+    font-family: 'Tajawal', 'Fraunces', Georgia, serif;
+  }
+  html[dir="rtl"] .legal-section ul li { padding-left: 0; padding-right: 22px; }
+  html[dir="rtl"] .legal-section ul li::before { left: auto; right: 0; }
+  html[dir="rtl"] .legal-section .info-box { border-left: none; border-right: 3px solid var(--afro-gold); }
+</style>
+</head>
+<body>
+
+<header class="legal-header">
+  <div class="nav-wrap">
+    <a href="../../" class="brand">
+      <img src="../../../img/logo-afrofintek-gold.png" alt="AfroFinTek" />
+    </a>
+    <a href="../../" class="back-link">← Back to home</a>
+    <div class="lang-switcher" role="navigation" aria-label="Language"><a href="../../../pt/legal/cookies/" class="lang-link" lang="pt">PT</a><span class="lang-sep">|</span><a href="#" class="lang-link active" lang="en">EN</a><span class="lang-sep">|</span><a href="../../../fr/legal/cookies/" class="lang-link" lang="fr">FR</a><span class="lang-sep">|</span><a href="../../../es/legal/cookies/" class="lang-link" lang="es">ES</a><span class="lang-sep">|</span><a href="../../../ar/legal/cookies/" class="lang-link" lang="ar">AR</a></div>
+  </div>
+</header>
+
+<main>
+  <section class="legal-hero">
+    <div class="container">
+      <span class="legal-eyebrow">Legal Documents · Cookies</span>
+      <h1>Cookie <em>Policy.</em></h1>
+      <p class="updated">Last updated: June 3, 2026</p>
+      <p class="intro">This policy explains how we use cookies and similar technologies on afrofintek.com and our applications. By continuing to browse, you accept the use described in this document, subject to your consent preferences.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="legal-toc" aria-label="Contents">
+      <h3>Contents</h3>
+      <ol>
+                <li><a href="#what">What are cookies</a></li>
+        <li><a href="#categories">Cookie categories</a></li>
+        <li><a href="#list">Cookies we use</a></li>
+        <li><a href="#third-party">Third-party cookies</a></li>
+        <li><a href="#manage">How to manage cookies</a></li>
+        <li><a href="#contact-cookies">Contact</a></li>
+      </ol>
+    </nav>
+
+    <div class="legal-body">
+            <section class="legal-section" id="what">
+        <span class="section-num">i.</span>
+        <h2>What are cookies</h2>
+        <p>Cookies are small text files saved by your browser when you visit a website. They allow the site to recognize your device on future visits, remember preferences and improve your experience.</p>
+                <p>In addition to traditional cookies, we may also use similar technologies such as localStorage, sessionStorage, tracking pixels and device identifiers, all subject to this policy.</p>
+      </section>
+      <section class="legal-section" id="categories">
+        <span class="section-num">ii.</span>
+        <h2>Cookie categories</h2>
+        <h3>Strictly necessary</h3>
+                <p>Essential for the site's operation. Without them, parts of the site do not work (authentication, security, forms). They do not require consent.</p>
+                <h3>Functional</h3>
+                <p>Allow remembering preferences and personalizing your experience (chosen language, entry splash, dark mode). You may disable them, but the experience will be less personalized.</p>
+                <h3>Analytics</h3>
+                <p>Help us understand how the site is used, in an aggregate and anonymous way, to improve the Services. They require your consent.</p>
+                <h3>Marketing</h3>
+                <p>We currently do not use marketing cookies. If they are implemented, it will be with your explicit consent.</p>
+      </section>
+      <section class="legal-section" id="list">
+        <span class="section-num">iii.</span>
+        <h2>Cookies we use</h2>
+        <div class="info-box">
+                  <p class="label">Strictly necessary</p>
+                  <p><strong>splash_seen</strong> · sessionStorage · Session · Remembers you have seen the entry splash in this session.</p>
+                  <p><strong>preferred_language</strong> · localStorage · 365 days · Remembers preferred language.</p>
+                </div>
+                <div class="info-box">
+                  <p class="label">Functional</p>
+                  <p><strong>theme</strong> · localStorage · 365 days · Remembers visual preference (light/dark).</p>
+                </div>
+                <div class="info-box">
+                  <p class="label">Analytics (future)</p>
+                  <p>When we implement analytics, we will update this section with the full list of cookies, providers and durations before any collection.</p>
+                </div>
+      </section>
+      <section class="legal-section" id="third-party">
+        <span class="section-num">iv.</span>
+        <h2>Third-party cookies</h2>
+        <p>We use third-party services that may set their own cookies:</p>
+                <ul>
+                  <li><strong>Vercel:</strong> hosting and edge network · session and security cookies</li>
+                  <li><strong>Supabase:</strong> database and authentication · session cookies when applicable</li>
+                  <li><strong>Google Fonts:</strong> fonts CSS · no cookies, but may log requests</li>
+                </ul>
+                <p>Each of these providers has its own privacy policy governing the use of these cookies. Please consult their respective sites for more information.</p>
+      </section>
+      <section class="legal-section" id="manage">
+        <span class="section-num">v.</span>
+        <h2>How to manage cookies</h2>
+        <p>You can manage cookies in several ways:</p>
+                <h3>Through the browser</h3>
+                <p>All browsers allow viewing, managing and deleting cookies. See specific instructions:</p>
+                <ul>
+                  <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener">Google Chrome</a></li>
+                  <li><a href="https://support.mozilla.org/kb/cookies-information-websites-store-on-your-computer" target="_blank" rel="noopener">Mozilla Firefox</a></li>
+                  <li><a href="https://support.apple.com/guide/safari/manage-cookies-sfri11471" target="_blank" rel="noopener">Safari</a></li>
+                  <li><a href="https://support.microsoft.com/help/4027947" target="_blank" rel="noopener">Microsoft Edge</a></li>
+                </ul>
+                <h3>Limitations</h3>
+                <p>Disabling essential cookies may prevent the site from working correctly. Functional cookies can be disabled without impacting security, though it affects personalization.</p>
+      </section>
+      <section class="legal-section" id="contact-cookies">
+        <span class="section-num">vi.</span>
+        <h2>Contact</h2>
+        <p>For questions about cookies or this policy, contact <a href="mailto:privacy@afrofintek.com">privacy@afrofintek.com</a>.</p>
+                <p>For detailed information about the processing of your data, see our <a href="../privacy/">Privacy Policy</a>.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="legal-footer">
+  <div class="container">
+    <div>
+      © 2026 AfroFinTek GmbH · AfroFinTek Lda
+    </div>
+    <div class="other-docs">
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms</a>
+      <a href="../../">Home</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="سياسة الخصوصية في AfroFinTek — كيف نتعامل مع بياناتك الشخصية بما يتوافق مع GDPR وقانون أنغولا رقم 22/11." />
+<title>سياسة الخصوصية · AfroFinTek</title>
+
+<link rel="alternate" hreflang="pt" href="https://afrofintek.com/pt/legal/privacy/" />
+<link rel="alternate" hreflang="en" href="https://afrofintek.com/en/legal/privacy/" />
+<link rel="alternate" hreflang="fr" href="https://afrofintek.com/fr/legal/privacy/" />
+<link rel="alternate" hreflang="es" href="https://afrofintek.com/es/legal/privacy/" />
+<link rel="alternate" hreflang="ar" href="https://afrofintek.com/ar/legal/privacy/" />
+<link rel="alternate" hreflang="x-default" href="https://afrofintek.com/pt/legal/privacy/" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --afro-navy: #06111F;
+    --afro-navy-2: #0A1A2E;
+    --afro-navy-3: #0E2240;
+    --afro-gold: #D9A441;
+    --afro-gold-light: #F4C766;
+    --afro-white: #F5F1E8;
+    --afro-cream: #EAE3D2;
+    --afro-text: #C8D0DC;
+    --afro-muted: #8995A3;
+    --afro-line: #1c2a3e;
+    --afro-line-strong: #2a3a52;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Manrope', system-ui, sans-serif;
+    --radius-md: 12px;
+  }
+  *,*::before,*::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--afro-navy);
+    color: var(--afro-text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a { color: var(--afro-gold-light); text-decoration: none; transition: color 0.2s ease; }
+  a:hover { color: var(--afro-gold); }
+  .container { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  /* ===== Header simplificado ===== */
+  .legal-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(6,17,31,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--afro-line);
+  }
+  .legal-header .nav-wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 24px;
+    max-width: 880px; margin: 0 auto;
+  }
+  .legal-header .brand img { height: 28px; width: auto; display: block; }
+  .legal-header .back-link {
+    font-size: 0.85rem; color: var(--afro-muted);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .legal-header .back-link:hover { color: var(--afro-gold-light); }
+
+  /* ===== Hero ===== */
+  .legal-hero { padding: 80px 0 50px; border-bottom: 1px solid var(--afro-line); }
+  .legal-eyebrow {
+    display: inline-block;
+    font-size: 0.72rem; letter-spacing: 0.22em;
+    color: var(--afro-gold); text-transform: uppercase;
+    font-weight: 600; margin-bottom: 24px;
+  }
+  .legal-hero h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(2rem, 4.5vw, 3.4rem);
+    line-height: 1.12;
+    margin: 0 0 20px;
+    color: var(--afro-white);
+    letter-spacing: -0.01em;
+  }
+  .legal-hero h1 em { font-style: italic; font-weight: 300; color: var(--afro-gold-light); }
+  .legal-hero .updated {
+    font-size: 0.85rem; color: var(--afro-muted);
+    margin-top: 10px;
+  }
+  .legal-hero .intro {
+    font-size: 1.08rem; line-height: 1.65;
+    color: var(--afro-text); max-width: 60ch;
+    margin-top: 24px;
+  }
+
+  /* ===== Table of contents ===== */
+  .legal-toc {
+    background: var(--afro-navy-2);
+    border: 1px solid var(--afro-line);
+    border-radius: var(--radius-md);
+    padding: 28px 32px;
+    margin: 40px 0 60px;
+  }
+  .legal-toc h3 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--afro-gold-light);
+    font-size: 0.95rem;
+    margin: 0 0 18px;
+    letter-spacing: 0.04em;
+  }
+  .legal-toc ol {
+    margin: 0; padding-left: 22px;
+    counter-reset: toc-counter;
+    list-style: none;
+  }
+  .legal-toc ol li {
+    counter-increment: toc-counter;
+    padding: 7px 0;
+    font-size: 0.92rem;
+  }
+  .legal-toc ol li::before {
+    content: counter(toc-counter, lower-roman) ".";
+    color: var(--afro-gold);
+    font-family: var(--font-display);
+    font-style: italic;
+    margin-right: 12px;
+    display: inline-block;
+    min-width: 32px;
+  }
+  .legal-toc ol li a { color: var(--afro-text); }
+  .legal-toc ol li a:hover { color: var(--afro-gold-light); }
+
+  /* ===== Sections ===== */
+  .legal-body { padding: 0 0 80px; }
+  .legal-section { margin-bottom: 64px; scroll-margin-top: 100px; }
+  .legal-section h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.65rem;
+    line-height: 1.25;
+    color: var(--afro-white);
+    margin: 0 0 8px;
+    position: relative;
+    padding-top: 4px;
+  }
+  .legal-section .section-num {
+    display: block;
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--afro-gold);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+  .legal-section h3 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--afro-gold-light);
+    font-size: 1.05rem;
+    margin: 32px 0 12px;
+  }
+  .legal-section p { margin: 14px 0; color: var(--afro-text); }
+  .legal-section p strong { color: var(--afro-white); font-weight: 600; }
+  .legal-section ul {
+    margin: 14px 0;
+    padding-left: 0;
+    list-style: none;
+  }
+  .legal-section ul li {
+    padding: 6px 0 6px 22px;
+    position: relative;
+    color: var(--afro-text);
+  }
+  .legal-section ul li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--afro-gold);
+    font-family: var(--font-display);
+  }
+  .legal-section .info-box {
+    margin: 24px 0;
+    padding: 20px 24px;
+    background: var(--afro-navy-2);
+    border-left: 3px solid var(--afro-gold);
+    border-radius: 4px;
+  }
+  .legal-section .info-box p { margin: 6px 0; }
+  .legal-section .info-box .label {
+    font-size: 0.72rem; letter-spacing: 0.2em;
+    color: var(--afro-gold); text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  /* ===== Footer ===== */
+  .legal-footer {
+    border-top: 1px solid var(--afro-line);
+    padding: 40px 0 60px;
+    color: var(--afro-muted);
+    font-size: 0.84rem;
+  }
+  .legal-footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .legal-footer .other-docs { display: flex; gap: 24px; }
+  .legal-footer .other-docs a { color: var(--afro-text); }
+
+  /* ===== Lang switcher ===== */
+  .lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+  }
+  .lang-switcher .lang-link {
+    color: var(--afro-muted);
+    padding: 5px 6px;
+    border-radius: 4px;
+  }
+  .lang-switcher .lang-link:hover { color: var(--afro-gold-light); }
+  .lang-switcher .lang-link.active {
+    color: var(--afro-gold);
+    pointer-events: none;
+  }
+  .lang-switcher .lang-sep { color: var(--afro-line-strong); }
+
+  /* ===== Mobile ===== */
+  @media (max-width: 640px) {
+    .legal-hero { padding: 50px 0 36px; }
+    .legal-toc { padding: 22px 24px; }
+    .legal-section { margin-bottom: 48px; }
+    .legal-section h2 { font-size: 1.4rem; }
+    .legal-footer .container { flex-direction: column; }
+  }
+
+  /* ===== RTL para árabe ===== */
+  html[dir="rtl"] body { font-family: 'Tajawal', 'Manrope', sans-serif; }
+  html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 {
+    font-family: 'Tajawal', 'Fraunces', Georgia, serif;
+  }
+  html[dir="rtl"] .legal-section ul li { padding-left: 0; padding-right: 22px; }
+  html[dir="rtl"] .legal-section ul li::before { left: auto; right: 0; }
+  html[dir="rtl"] .legal-section .info-box { border-left: none; border-right: 3px solid var(--afro-gold); }
+</style>
+</head>
+<body>
+
+<header class="legal-header">
+  <div class="nav-wrap">
+    <a href="../../" class="brand">
+      <img src="../../../img/logo-afrofintek-gold.png" alt="AfroFinTek" />
+    </a>
+    <a href="../../" class="back-link">← العودة إلى الصفحة الرئيسية</a>
+    <div class="lang-switcher" role="navigation" aria-label="Language"><a href="../../../pt/legal/privacy/" class="lang-link" lang="pt">PT</a><span class="lang-sep">|</span><a href="../../../en/legal/privacy/" class="lang-link" lang="en">EN</a><span class="lang-sep">|</span><a href="../../../fr/legal/privacy/" class="lang-link" lang="fr">FR</a><span class="lang-sep">|</span><a href="../../../es/legal/privacy/" class="lang-link" lang="es">ES</a><span class="lang-sep">|</span><a href="#" class="lang-link active" lang="ar">AR</a></div>
+  </div>
+</header>
+
+<main>
+  <section class="legal-hero">
+    <div class="container">
+      <span class="legal-eyebrow">الوثائق القانونية · الخصوصية</span>
+      <h1>سياسة <em>الخصوصية.</em></h1>
+      <p class="updated">آخر تحديث: 3 يونيو 2026</p>
+      <p class="intro">في AfroFinTek، نأخذ حماية بياناتك الشخصية بجدية. تصف هذه السياسة كيفية جمع واستخدام ومشاركة وحماية معلوماتك عند التفاعل مع خدماتنا ومواقعنا وتطبيقاتنا.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="legal-toc" aria-label="المحتويات">
+      <h3>المحتويات</h3>
+      <ol>
+                <li><a href="#responsible">المسؤول عن المعالجة</a></li>
+        <li><a href="#data-collected">البيانات التي نجمعها</a></li>
+        <li><a href="#purposes">أغراض المعالجة</a></li>
+        <li><a href="#legal-basis">الأساس القانوني</a></li>
+        <li><a href="#recipients">مستلمو البيانات</a></li>
+        <li><a href="#transfers">النقل الدولي</a></li>
+        <li><a href="#retention">فترة الاحتفاظ</a></li>
+        <li><a href="#rights">حقوقك</a></li>
+        <li><a href="#security">الأمان</a></li>
+        <li><a href="#changes">تغييرات السياسة</a></li>
+      </ol>
+    </nav>
+
+    <div class="legal-body">
+            <section class="legal-section" id="responsible">
+        <span class="section-num">i.</span>
+        <h2>المسؤول عن المعالجة</h2>
+        <p>تتم معالجة بياناتك الشخصية تحت المسؤولية المشتركة لجهتين:</p>
+                <div class="info-box">
+                  <p class="label">الكيان الأوروبي (المقر)</p>
+                  <p><strong>AfroFinTek GmbH</strong><br/>Jürgensallee 70c<br/>22609 هامبورغ · ألمانيا<br/>البريد الإلكتروني: <a href="mailto:contacto@afrofintek.com">contacto@afrofintek.com</a></p>
+                </div>
+                <div class="info-box">
+                  <p class="label">الكيان الأنغولي (العمليات)</p>
+                  <p><strong>AfroFinTek Lda</strong><br/>المنطقة الصناعية في فيانا، قطعة 242<br/>فيانا، لواندا · أنغولا<br/>البريد الإلكتروني: <a href="mailto:contacto@afrofintek.com">contacto@afrofintek.com</a></p>
+                </div>
+                <p>للمسائل المتعلقة بحماية البيانات، يمكنك التواصل مع مسؤول حماية البيانات (DPO) عبر <a href="mailto:privacy@afrofintek.com">privacy@afrofintek.com</a>.</p>
+      </section>
+      <section class="legal-section" id="data-collected">
+        <span class="section-num">ii.</span>
+        <h2>البيانات التي نجمعها</h2>
+        <p>نجمع فئات مختلفة من البيانات الشخصية اعتماداً على كيفية تفاعلك معنا:</p>
+                <h3>البيانات التي تقدمها مباشرة</h3>
+                <ul>
+                  <li>الاسم والبريد الإلكتروني ورقم الهاتف (نماذج الاتصال، التسجيل)</li>
+                  <li>الشركة والمنصب والدولة (النماذج المؤسسية)</li>
+                  <li>محتوى الرسائل التي ترسلها إلينا</li>
+                  <li>وثائق الهوية (Kilapi فقط، خاضع لـ KYC)</li>
+                </ul>
+                <h3>البيانات المجمعة تلقائياً</h3>
+                <ul>
+                  <li>عنوان IP، نوع الجهاز، المتصفح، نظام التشغيل</li>
+                  <li>الصفحات التي تمت زيارتها، الوقت المُقضى، المُحيل</li>
+                  <li>الموقع التقريبي (المدينة) بناءً على IP</li>
+                  <li>معرفات ملفات تعريف الارتباط (انظر سياسة ملفات تعريف الارتباط)</li>
+                </ul>
+                <h3>بيانات الطرف الثالث</h3>
+                <ul>
+                  <li>معلومات من مزودي الدفع (Kilapi)</li>
+                  <li>التحقق من الهوية عبر خدمات KYC المعتمدة</li>
+                  <li>بيانات وسائل التواصل الاجتماعي عند الاتصال عبر OAuth</li>
+                </ul>
+      </section>
+      <section class="legal-section" id="purposes">
+        <span class="section-num">iii.</span>
+        <h2>أغراض المعالجة</h2>
+        <p>نقوم بمعالجة بياناتك الشخصية للأغراض التالية:</p>
+                <ul>
+                  <li><strong>تقديم الخدمات:</strong> تمكين استخدام منصاتنا (Yamioo، Yamilook، Sumba، Kilapi، AfroLoc) وتلبية طلبات الاتصال.</li>
+                  <li><strong>التواصل:</strong> الرد على الاستفسارات، إرسال تحديثات حول الخدمات المتعاقد عليها والمعلومات التشغيلية الأساسية.</li>
+                  <li><strong>التحسين المستمر:</strong> التحليل المجمّع لفهم أنماط الاستخدام وتحسين الميزات.</li>
+                  <li><strong>التسويق (بموافقة):</strong> إرسال النشرة الإخبارية، أخبار المنتجات والفرص، دائماً مع خيار واضح لإلغاء الاشتراك.</li>
+                  <li><strong>الامتثال القانوني:</strong> الالتزامات الضريبية والمحاسبية والتنظيمية (BdA أنغولا لخدمات Kilapi المالية).</li>
+                  <li><strong>الأمان:</strong> منع الاحتيال، مراقبة الوصول، اكتشاف الاستخدام غير المشروع.</li>
+                </ul>
+      </section>
+      <section class="legal-section" id="legal-basis">
+        <span class="section-num">iv.</span>
+        <h2>الأساس القانوني</h2>
+        <p>وفقاً للمادة 6 من GDPR والمادة 6 من قانون أنغولا رقم 22/11، نعالج بياناتك استناداً إلى:</p>
+                <ul>
+                  <li><strong>الموافقة</strong> (المادة 6(1)(أ) GDPR): لإرسال النشرة الإخبارية، التسويق، ملفات تعريف الارتباط غير الأساسية.</li>
+                  <li><strong>تنفيذ العقد</strong> (المادة 6(1)(ب) GDPR): لتقديم الخدمات التي تعاقدت عليها.</li>
+                  <li><strong>الالتزام القانوني</strong> (المادة 6(1)(ج) GDPR): الامتثال للالتزامات الضريبية والمحاسبية والتنظيمية.</li>
+                  <li><strong>المصلحة المشروعة</strong> (المادة 6(1)(و) GDPR): أمان المنصة، منع الاحتيال، تحسين الخدمات المجمعة.</li>
+                </ul>
+                <p>يمكنك سحب الموافقة في أي وقت، دون التأثير على مشروعية المعالجة السابقة.</p>
+      </section>
+      <section class="legal-section" id="recipients">
+        <span class="section-num">v.</span>
+        <h2>مستلمو البيانات</h2>
+        <p>نشارك بياناتك فقط مع جهات تم اختيارها بعناية، ومن خلال عقود تضمن حماية مكافئة:</p>
+                <ul>
+                  <li><strong>المعالجون الفرعيون التقنيون:</strong> Vercel (الاستضافة)، Supabase (قاعدة البيانات)، Resend (البريد الإلكتروني للمعاملات) — جميعها مع شهادات أمان مناسبة.</li>
+                  <li><strong>مزودو الدفع (Kilapi):</strong> المؤسسات المالية المعتمدة من البنك الوطني الأنغولي.</li>
+                  <li><strong>السلطات العامة:</strong> فقط عندما يقتضي ذلك القانون أو أمر قضائي.</li>
+                  <li><strong>المدققون والمستشارون:</strong> تحت التزام السرية.</li>
+                </ul>
+                <p><strong>لا نبيع بياناتك الشخصية أبداً لأطراف ثالثة لأغراض التسويق.</strong></p>
+      </section>
+      <section class="legal-section" id="transfers">
+        <span class="section-num">vi.</span>
+        <h2>النقل الدولي</h2>
+        <p>نظراً لأننا نعمل بين الاتحاد الأوروبي (هامبورغ) وأنغولا، فقد يتم نقل بعض بياناتك بين هذه الولايات القضائية. نضمن أن عمليات النقل هذه تحترم:</p>
+                <ul>
+                  <li>الفصل الخامس من GDPR بشأن النقل إلى بلدان ثالثة</li>
+                  <li>الشروط التعاقدية النموذجية (SCC) المعتمدة من المفوضية الأوروبية</li>
+                  <li>تدابير تقنية وتنظيمية تكميلية عند الاقتضاء</li>
+                </ul>
+                <p>بالنسبة للنقل إلى بلدان أخرى، نضمن مستوى حماية يعادل GDPR.</p>
+      </section>
+      <section class="legal-section" id="retention">
+        <span class="section-num">vii.</span>
+        <h2>فترة الاحتفاظ</h2>
+        <p>نحتفظ ببياناتك فقط للفترة اللازمة للأغراض المذكورة:</p>
+                <ul>
+                  <li><strong>بيانات الحساب:</strong> أثناء نشاط الحساب + 24 شهراً بعد الإلغاء</li>
+                  <li><strong>البيانات التعاقدية والضريبية:</strong> 10 سنوات (التزام قانوني)</li>
+                  <li><strong>بيانات التسويق:</strong> حتى سحب الموافقة</li>
+                  <li><strong>سجلات الأمان:</strong> 12 شهراً</li>
+                  <li><strong>رسائل الاتصال:</strong> 36 شهراً</li>
+                </ul>
+                <p>بعد هذه الفترات، يتم حذف البيانات بشكل آمن أو إخفاء هويتها.</p>
+      </section>
+      <section class="legal-section" id="rights">
+        <span class="section-num">viii.</span>
+        <h2>حقوقك</h2>
+        <p>وفقاً لـ GDPR (المواد 15-22) وقانون أنغولا رقم 22/11، تتمتع بالحقوق التالية:</p>
+                <ul>
+                  <li><strong>حق الوصول:</strong> الحصول على نسخة من البيانات التي نعالجها عنك</li>
+                  <li><strong>حق التصحيح:</strong> تصحيح البيانات غير الدقيقة أو غير الكاملة</li>
+                  <li><strong>حق المحو ("الحق في النسيان"):</strong> طلب حذف بياناتك</li>
+                  <li><strong>حق التقييد:</strong> تقييد المعالجة في ظروف معينة</li>
+                  <li><strong>حق النقل:</strong> استلام بياناتك بتنسيق منظم</li>
+                  <li><strong>حق الاعتراض:</strong> الاعتراض على المعالجة القائمة على المصلحة المشروعة أو التسويق</li>
+                  <li><strong>الحق في عدم الخضوع لقرارات آلية</strong> ذات آثار كبيرة</li>
+                </ul>
+                <p>لممارسة أي من هذه الحقوق، تواصل معنا عبر <a href="mailto:privacy@afrofintek.com">privacy@afrofintek.com</a>. سنرد خلال 30 يوماً كحد أقصى.</p>
+                <p>كما يحق لك تقديم شكوى إلى سلطة إشرافية:</p>
+                <ul>
+                  <li><strong>ألمانيا:</strong> Hamburgische Beauftragte für Datenschutz und Informationsfreiheit</li>
+                  <li><strong>أنغولا:</strong> وكالة حماية البيانات (APD)</li>
+                </ul>
+      </section>
+      <section class="legal-section" id="security">
+        <span class="section-num">ix.</span>
+        <h2>الأمان</h2>
+        <p>نطبق تدابير تقنية وتنظيمية مناسبة لحماية بياناتك:</p>
+                <ul>
+                  <li>تشفير TLS لجميع الاتصالات</li>
+                  <li>تشفير البيانات الحساسة أثناء التخزين</li>
+                  <li>التحكم في الوصول القائم على الأدوار (RBAC)</li>
+                  <li>المراقبة الأمنية المستمرة</li>
+                  <li>النسخ الاحتياطية المنتظمة وخطة التعافي من الكوارث</li>
+                  <li>التدريب المستمر للفريق على حماية البيانات</li>
+                  <li>عمليات تدقيق الأمن المنتظمة</li>
+                </ul>
+                <p>في حالة حدوث انتهاك للبيانات الشخصية مع وجود خطر على حقوقك وحرياتك، نخطر السلطة الإشرافية المختصة خلال 72 ساعة، وعند الاقتضاء، الأشخاص المعنيين.</p>
+      </section>
+      <section class="legal-section" id="changes">
+        <span class="section-num">x.</span>
+        <h2>تغييرات السياسة</h2>
+        <p>قد نقوم بتحديث سياسة الخصوصية هذه دورياً لتعكس التغييرات في ممارساتنا أو الإطار القانوني أو خدماتنا. تاريخ آخر تحديث مذكور أعلى هذه الصفحة.</p>
+                <p>للتغييرات الجوهرية التي تؤثر على حقوقك، سنخطرك عبر البريد الإلكتروني (إذا كان لديك حساب) أو من خلال إشعار بارز على الموقع، قبل 30 يوماً على الأقل.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="legal-footer">
+  <div class="container">
+    <div>
+      © 2026 AfroFinTek GmbH · AfroFinTek Lda
+    </div>
+    <div class="other-docs">
+      <a href="../terms/">الشروط</a>
+      <a href="../cookies/">ملفات تعريف الارتباط</a>
+      <a href="../../">الرئيسية</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AfroFinTek — Financial technology for a more connected Africa</title>
+  <meta name="description" content="AfroFinTek develops digital solutions that connect people, businesses, location, payments, local search and financial inclusion." />
+
+  <link rel="alternate" hreflang="pt" href="https://afrofintek.com/pt/" />
+  <link rel="alternate" hreflang="en" href="https://afrofintek.com/en/" />
+  <link rel="alternate" hreflang="fr" href="https://afrofintek.com/fr/" />
+  <link rel="alternate" hreflang="es" href="https://afrofintek.com/es/" />
+  <link rel="alternate" hreflang="ar" href="https://afrofintek.com/ar/" />
+  <link rel="alternate" hreflang="x-default" href="https://afrofintek.com/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@300;400;500;600&family=Tajawal:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --afro-navy: #06111F;
+      --afro-navy-2: #0B1B2E;
+      --afro-gold: #D9A441;
+      --afro-gold-light: #F4C766;
+      --afro-text: #E8EEF5;
+      --afro-text-soft: #D9E1EA;
+      --afro-muted: #8995A3;
+      --afro-line: rgba(217, 225, 234, 0.10);
+      --afro-line-strong: rgba(217, 225, 234, 0.22);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+      background: var(--afro-navy);
+      color: var(--afro-text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 90% 60% at 50% 100%, rgba(217,164,65,0.15), transparent 60%),
+        radial-gradient(ellipse 60% 40% at 80% 20%, rgba(217,164,65,0.08), transparent 60%);
+    }
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 640px;
+      width: 100%;
+      text-align: center;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 48px;
+    }
+    .brand-mark {
+      width: 56px; height: 56px;
+      display: grid; place-items: center;
+      background: radial-gradient(circle at 30% 30%, var(--afro-gold-light), var(--afro-gold) 65%, #8a6020 100%);
+      border-radius: 12px;
+      color: var(--afro-navy);
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.6rem;
+      box-shadow: 0 8px 24px -6px rgba(217,164,65,0.45);
+    }
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.8rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+    .brand-name b { font-weight: 600; }
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    h1 em {
+      font-style: italic;
+      font-weight: 300;
+      color: var(--afro-gold-light);
+    }
+    .sub {
+      font-size: 0.95rem;
+      color: var(--afro-text-soft);
+      max-width: 48ch;
+      margin: 0 auto 48px;
+      line-height: 1.6;
+    }
+    .eyebrow {
+      font-size: 0.74rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--afro-gold);
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+    .langs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .lang-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 22px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--afro-line-strong);
+      border-radius: 12px;
+      color: var(--afro-text);
+      text-decoration: none;
+      font-size: 0.98rem;
+      font-weight: 500;
+      transition: all 0.3s cubic-bezier(.2,.7,.2,1);
+    }
+    .lang-btn:hover {
+      background: rgba(217,164,65,0.08);
+      border-color: var(--afro-gold);
+      transform: translateY(-2px);
+    }
+    .lang-btn .code {
+      font-family: 'Fraunces', Georgia, serif;
+      font-style: italic;
+      font-size: 0.85rem;
+      color: var(--afro-gold);
+    }
+    .lang-btn[data-lang="ar"] { direction: rtl; font-family: 'Tajawal', 'Manrope', sans-serif; }
+    .auto-redirect {
+      margin-top: 24px;
+      font-size: 0.78rem;
+      color: var(--afro-muted);
+      font-style: italic;
+    }
+    .auto-redirect a {
+      color: var(--afro-gold);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(217,164,65,0.4);
+    }
+    .countdown {
+      font-family: 'Fraunces', Georgia, serif;
+      color: var(--afro-gold-light);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark">A</div>
+      <div class="brand-name"><b>Afro</b>FinTek</div>
+    </div>
+
+    <div class="eyebrow">Welcome · Bem-vindo · Bienvenue · Bienvenido · مرحبًا</div>
+
+    <h1>Choose your language <em>to continue.</em></h1>
+    <p class="sub">Financial technology for a more connected Africa.</p>
+
+    <div class="langs">
+      <a href="pt/" class="lang-btn" data-lang="pt">
+        <span>Português</span><span class="code">PT</span>
+      </a>
+      <a href="en/" class="lang-btn" data-lang="en">
+        <span>English</span><span class="code">EN</span>
+      </a>
+      <a href="fr/" class="lang-btn" data-lang="fr">
+        <span>Français</span><span class="code">FR</span>
+      </a>
+      <a href="es/" class="lang-btn" data-lang="es">
+        <span>Español</span><span class="code">ES</span>
+      </a>
+      <a href="ar/" class="lang-btn" data-lang="ar">
+        <span>العربية</span><span class="code">AR</span>
+      </a>
+    </div>
+
+    <p class="auto-redirect">
+      Auto-redirecting in <span class="countdown" id="countdown">5</span>s ·
+      <a href="#" id="cancel-redirect">Cancel</a>
+    </p>
+  </div>
+
+  <script>
+    const supported = ['pt', 'en', 'fr', 'es', 'ar'];
+    const browserLang = (navigator.language || 'en').toLowerCase().split('-')[0];
+    const target = supported.includes(browserLang) ? browserLang : 'en';
+
+    let seconds = 5;
+    let cancelled = false;
+    const countdownEl = document.getElementById('countdown');
+    const cancelLink = document.getElementById('cancel-redirect');
+
+    cancelLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      cancelled = true;
+      document.querySelector('.auto-redirect').style.opacity = '0.35';
+      document.querySelector('.auto-redirect').innerHTML = 'Auto-redirect cancelled. Select a language above.';
+    });
+
+    const interval = setInterval(() => {
+      if (cancelled) { clearInterval(interval); return; }
+      seconds -= 1;
+      countdownEl.textContent = seconds;
+      if (seconds <= 0) {
+        clearInterval(interval);
+        window.location.href = `${target}/`;
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
